@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a1117">
+  <meta name="description" content="BSAcraft — Minecraft Java в мире Небес и Бездны. Шесть стихий магии, три валюты и 40 амулетов. Адрес сервера mcgraw-fuse.tun.ply.gg.">
+  <title>BSAcraft — Небеса и Бездна</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="BSAcraft, главная"><span class="brand-symbol" aria-hidden="true">✦</span><span>BSA<span class="brand-light">craft</span></span></a>
+      <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
+      <nav id="navigation" aria-label="Основная навигация"><a href="#worlds">Мир сервера</a><a href="#magic">Магия</a><a href="#amulets">Амулеты</a><a href="#join">Как начать</a></nav>
+      <a class="button button-small" href="#join">Начать играть</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <img class="hero-art" src="assets/worlds.webp" alt="Фантазийный пейзаж с белокаменной цитаделью над облаками и тёмной крепостью у лавового разлома" fetchpriority="high" width="1672" height="941">
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <p class="eyebrow hero-label">MINECRAFT JAVA <span>·</span> PAPER 26.3</p>
+        <h1 id="hero-title">Небеса<br>и <span>Бездна.</span></h1>
+        <p class="hero-copy">Свой мир. Свои правила.<br>Выживание, магия шести стихий и сила,<br class="desktop-break"> которую ты собираешь сам.</p>
+        <div class="hero-actions"><a class="button" href="#join">Войти в мир</a><a class="button button-outline" href="#worlds">Узнать о сервере</a></div>
+        <button class="address" data-copy="mcgraw-fuse.tun.ply.gg" aria-label="Скопировать адрес mcgraw-fuse.tun.ply.gg"><span class="address-label">АДРЕС СЕРВЕРА</span><strong>mcgraw-fuse.tun.ply.gg</strong><span class="copy-icon" aria-hidden="true">⧉</span></button>
+      </div>
+      <p class="art-caption">Художественная иллюстрация</p>
+    </section>
+    <section class="intro-strip" aria-label="Возможности BSAcraft"><div class="container intro-grid"><p><strong>Выживание</strong><span>Твой дом и твои приключения</span></p><p><strong>6 стихий магии</strong><span>24 заклинания в книге</span></p><p><strong>40 амулетов</strong><span>Собственная сборка за Души</span></p></div></section>
+
+    <section class="section worlds-section" id="worlds" aria-labelledby="worlds-title">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">ДВА ОБЛИКА ОДНОГО МИРА</p><h2 id="worlds-title">Свет над облаками.<br>Огонь под ногами.</h2></div><p class="section-description">Строй, исследуй и развивай персонажа.<br>У каждого приключения здесь своя сторона.</p></div>
+        <div class="world-grid">
+          <article class="world-panel heaven"><div class="world-art" aria-hidden="true"></div><div class="world-panel-copy"><span class="world-symbol" aria-hidden="true">✧</span><p class="eyebrow">НЕБЕСА</p><h3>Выше суеты.</h3><p>Светлая сторона BSAcraft. Ферма Рая, урожай и место для новых замыслов.</p><span class="world-detail">Ферма Рая</span></div></article>
+          <article class="world-panel abyss"><div class="world-art" aria-hidden="true"></div><div class="world-panel-copy"><span class="world-symbol" aria-hidden="true">◇</span><p class="eyebrow">БЕЗДНА</p><h3>Навстречу огню.</h3><p>Арена Бездны ждёт тех, кто готов испытать своё снаряжение и магию в бою.</p><span class="world-detail">Арена с мобами</span></div></article>
+        </div>
+        <div class="utility-row"><div><span aria-hidden="true">⌂</span><p><strong>Свой дом</strong><span>Сохраняй точки и возвращайся к ним</span></p></div><div><span aria-hidden="true">▱</span><p><strong>Своя территория</strong><span>Приваты и друзья участка</span></p></div><div><span aria-hidden="true">✦</span><p><strong>Своя компания</strong><span>Телепортация по согласию игрока</span></p></div></div>
+      </div>
+    </section>
+
+    <section class="section magic-section" id="magic" aria-labelledby="magic-title">
+      <div class="container magic-layout">
+        <div class="magic-intro"><p class="eyebrow">СИЛА В ТВОИХ РУКАХ</p><h2 id="magic-title">Найди<br>свою стихию.</h2><p>От огненного копья до исцеляющего света. Изучай заклинания, расходуй ману и развивай мастерство.</p><button class="command" data-copy="/bmagic"><span>Книга магии</span><code>/bmagic</code><span aria-hidden="true">⧉</span></button></div>
+        <div class="magic-browser"><div class="element-tabs" role="tablist" aria-label="Стихии магии"><button role="tab" id="tab-fire" aria-controls="spell-panel" aria-selected="true" data-school="fire">Огонь</button><button role="tab" id="tab-frost" aria-controls="spell-panel" aria-selected="false" tabindex="-1" data-school="frost">Лёд</button><button role="tab" id="tab-storm" aria-controls="spell-panel" aria-selected="false" tabindex="-1" data-school="storm">Гроза</button><button role="tab" id="tab-wind" aria-controls="spell-panel" aria-selected="false" tabindex="-1" data-school="wind">Ветер</button><button role="tab" id="tab-shadow" aria-controls="spell-panel" aria-selected="false" tabindex="-1" data-school="shadow">Тьма</button><button role="tab" id="tab-light" aria-controls="spell-panel" aria-selected="false" tabindex="-1" data-school="light">Свет</button></div><div id="spell-panel" role="tabpanel" aria-labelledby="tab-fire" tabindex="0"><div class="spell-school"><span id="school-symbol" aria-hidden="true">✹</span><div><p class="eyebrow" id="school-role">ПЛАМЯ И ВЗРЫВНЫЕ АТАКИ</p><h3 id="school-name">Огонь</h3></div></div><div id="spell-list" class="spell-list"></div></div></div>
+      </div>
+    </section>
+
+    <section class="section currency-section" aria-labelledby="currency-title"><div class="container"><div class="section-heading"><div><p class="eyebrow">ЭКОНОМИКА BSAcraft</p><h2 id="currency-title">У каждой валюты<br>своё назначение.</h2></div></div><div class="currencies"><article class="currency grace"><span class="coin" aria-hidden="true">✧</span><h3>Благодать</h3><p>Награда за добрые поступки и защиту мира. Используется для торговли между игроками.</p></article><article class="currency sins"><span class="coin" aria-hidden="true">◇</span><h3>Грехи</h3><p>Тёмная валюта поступков. Вместе с Благодатью участвует в торговле и аукционе.</p></article><article class="currency souls"><span class="coin" aria-hidden="true">✦</span><h3>Души</h3><p>Валюта отдельной лавки и коллекции амулетов. Способ получения уточняй у администрации.</p></article></div></div></section>
+
+    <section class="section amulets-section" id="amulets" aria-labelledby="amulets-title"><div class="container"><div class="section-heading"><div><p class="eyebrow">НОВОЕ В BSAcraft</p><h2 id="amulets-title">Маленький артефакт.<br>Твоя большая сила.</h2></div><div class="amulet-heading-note"><strong>40 амулетов · 4 активных слота</strong><p>Купи в игре за Души и собери сочетание бонусов.<br>Коллекция сохраняется после смерти.</p></div></div><div class="catalog-toolbar"><div class="filters" role="group" aria-label="Фильтр амулетов"><button class="active" data-filter="all" aria-pressed="true">Все амулеты</button><button data-filter="heaven" aria-pressed="false">Небеса</button><button data-filter="abyss" aria-pressed="false">Бездна</button></div><label class="search"><span class="sr-only">Найти амулет</span><input id="amulet-search" type="search" placeholder="Найти амулет" autocomplete="off"><span aria-hidden="true">⌕</span></label></div><div class="amulet-grid" id="amulet-grid"></div><p id="empty-catalog" class="empty-state" hidden>Амулеты с таким названием не найдены.</p><div class="catalog-bottom"><p><span id="catalog-count" aria-live="polite">40 амулетов</span><span>Цены отражают текущий каталог и могут меняться.</span></p><button class="button button-outline" id="show-all" aria-expanded="false" aria-controls="amulet-grid">Показать все 40</button></div><div class="game-purchase"><p>Покупка и выбор сборки проходят на сервере.</p><button class="command" data-copy="/amulets"><span>Меню амулетов</span><code>/amulets</code><span aria-hidden="true">⧉</span></button></div></div></section>
+
+    <section class="section join-section" id="join" aria-labelledby="join-title"><div class="container join-layout"><div><p class="eyebrow">ДО ВСТРЕЧИ В ИГРЕ</p><h2 id="join-title">Твоя история<br>начинается здесь.</h2><p class="join-copy">Открой Minecraft Java Edition 26.3<br>и добавь BSAcraft в список серверов.</p><button class="address address-large" data-copy="mcgraw-fuse.tun.ply.gg" aria-label="Скопировать адрес сервера"><span class="address-label">MINECRAFT JAVA</span><strong>mcgraw-fuse.tun.ply.gg</strong><span class="copy-icon" aria-hidden="true">⧉</span></button></div><div class="join-steps"><article><span aria-hidden="true">+</span><div><h3>Добавь сервер</h3><p>В разделе «Сетевая игра» выбери «Добавить». Укажи название BSAcraft и адрес слева.</p></div></article><article><span aria-hidden="true">⌘</span><div><h3>Войди в игру</h3><p>После подключения следуй подсказкам AuthMe. Пароль вводится в игровом чате командой входа.</p></div></article><article><span aria-hidden="true">✧</span><div><h3>Найди своё приключение</h3><p>Открой <code>/bmagic</code> для магии, <code>/privat</code> для участков и <code>/amulets</code> для амулетов.</p></div></article></div></div></section>
+
+    <section class="faq-section"><div class="container faq-layout"><h2>Перед входом</h2><div class="faq-list"><details><summary>Как получить Души и купить амулет?</summary><p>Души используются внутри сервера. Получение валюты уточняй у администрации. Покупка амулета проходит в меню <code>/amulets</code> с подтверждением цены. Оплата на сайте пока не подключена.</p></details><details><summary>Можно зайти с Bedrock Edition?</summary><p>Подтверждённое подключение относится к Minecraft Java Edition. Bedrock-подключение пока не подтверждено.</p></details><details><summary>Нужно ли входить в аккаунт на сайте?</summary><p>Для игры достаточно подключиться к серверу и пройти вход AuthMe в Minecraft. Подтверждение аккаунта через сайт пока не подключено.</p></details><details><summary>Что делать, если сервер недоступен?</summary><p>Проверь версию Java Edition и адрес сервера. Для подключения должны одновременно работать сервер BSAcraft и туннель playit.gg. Текущее состояние онлайна на этой странице не отображается.</p></details></div></div></section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-symbol" aria-hidden="true">✦</span><span>BSA<span class="brand-light">craft</span></span></a><p>Небеса и Бездна. Мир, который создаём вместе.</p><a href="#join">mcgraw-fuse.tun.ply.gg</a></div></footer>
+  <dialog id="amulet-dialog" aria-labelledby="amulet-dialog-title"><button class="dialog-close" aria-label="Закрыть">×</button><span class="amulet-mark dialog-mark" id="dialog-mark" aria-hidden="true">✦</span><p class="eyebrow" id="dialog-realm"></p><h2 id="amulet-dialog-title"></h2><ul id="dialog-bonuses"></ul><p class="dialog-price" id="dialog-price"></p><p class="dialog-description">Купи амулет на сервере и добавь его в один из четырёх активных слотов.</p><button class="button" data-copy="/amulets">Скопировать /amulets</button></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <dialog id="copy-dialog" aria-labelledby="copy-title"><button class="dialog-close" aria-label="Закрыть">×</button><h2 id="copy-title">Скопируй текст</h2><p>Автоматическое копирование недоступно. Выдели и скопируй текст вручную.</p><input id="copy-value" readonly aria-label="Текст для копирования"><button class="button copy-dismiss">Готово</button></dialog>
+</body>
+</html>
